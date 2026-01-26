@@ -69,7 +69,7 @@
                 <option value="m9">৯ম অধ্যায়: ব্যক্তিগত বিক্রয় ও বিক্রয়কতা</option>
                 <option value="m10">১০ম অধ্যায়: বিপণনে সমসাময়িক বিষয়</option>
             </select>
-            <button class="pdf-btn" onclick="downloadPDF()">📄 ডাউনলোড PDF (অত্যাধুনিক লেআউট)</button>
+            <button class="pdf-btn" onclick="downloadPDF()">📄 ডাউনলোড PDF</button>
         </div>
 
         <div class="card-container" id="swipeArea">
